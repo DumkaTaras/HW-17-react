@@ -1,0 +1,57 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.addContact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid black;
+    width: 400px;
+    margin: 0 auto;
+}
+
+.addContact input{
+    margin-top: -10px;
+    padding: 5px;
+    width: 200px;
+}
+
+.Add_Contact{
+    margin-top: 20px;
+    padding: 8px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+    margin-bottom: 10px;
+
+    &:hover{
+        background-color: #0056b3;
+    }
+}
+.contact_List p{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.delete{
+    background-color: rgb(178, 199, 199);
+    margin-left: 10px;
+    padding: 5px 10px;
+    color: rgb(58, 49, 49);
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+
+    &:hover{
+        background-color: #a0343e;
+        color: white;
+    }
+}
